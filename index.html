@@ -4163,14 +4163,14 @@ renderPointsTable();
       {name:"Yogendra Singh Bhati",runs:338,matches:19,fifties:1,hundreds:0},
       {name:"Kuldeep Singh Naruka",runs:1811,matches:102,fifties:2,hundreds:0},
       {name:"Keshav Singh",runs:112,matches:41,fifties:0,hundreds:0},
-      {name:"Kishan Yadav",runs:2919,matches:163,fifties:7,hundreds:0},
+      {name:"Kishan Yadav",runs:2986,matches:165,fifties:8,hundreds:0},
       {name:"Yuvraj Singh Rathore",runs:994,matches:48,fifties:2,hundreds:0},
       {name:"Balveer Singh Rathore",runs:2265,matches:149,fifties:1,hundreds:0},
       {name:"Mehendra Singh Rathore",runs:1426,matches:109,fifties:0,hundreds:0},
-      {name:"Piyush Yadav",runs:1151,matches:103,fifties:1,hundreds:0},
-      {name:"Ashutosh Yadav",runs:2315,matches:147,fifties:3,hundreds:0},
+      {name:"Piyush Yadav",runs:1051,matches:103,fifties:1,hundreds:0},
+      {name:"Ashutosh Yadav",runs:2403,matches:155,fifties:3,hundreds:0},
       {name:"Vishnu Yadav",runs:1825,matches:100,fifties:1,hundreds:0},
-      {name:"Yogesh",runs:110,matches:57,fifties:0,hundreds:0},
+      {name:"Yogesh",runs:123,matches:57,fifties:0,hundreds:0},
       {name:"Ayush",runs:278,matches:37,fifties:0,hundreds:0}
     ];
 
@@ -4381,18 +4381,19 @@ renderPointsTable();
 (function(){
 
 const players = [
- {name:"Yash Vardhan Singh Naruka",runs:4775,fifties:13,wickets:142,rank:2},
- {name:"Shaurya Vardhan Singh Naruka",runs:4321,fifties:9,wickets:207,rank:1},
- {name:"Kishan Yadav",runs:2919,fifties:7,wickets:204,rank:3},
- {name:"Balveer Singh Rathore",runs:2265,fifties:1,wickets:76,rank:8},
- {name:"Ashutosh Yadav",runs:2315,fifties:3,wickets:168,rank:4},
- {name:"Kuldeep Singh Naruka",runs:1811,fifties:2,wickets:89,rank:11},
- {name:"Mahendra Singh Rathore",runs:1426,fifties:0,wickets:80,rank:10},
- {name:"Piyush Yadav",runs:1251,fifties:0,wickets:91,rank:5},
- {name:"Vishnu Yadav",runs:1211,fifties:1,wickets:125,rank:8},
- {name:"Yuvraj Singh Rathore",runs:994,fifties:2,wickets:49,rank:7},
- {name:"Yogendra Singh Bhati",runs:328,fifties:1,wickets:30,rank:6},
- {name:"Keshav Singh",runs:125,fifties:0,wickets:2,rank:12}
+ {name:"Yash Vardhan Singh Naruka",runs:4807,fifties:13,wickets:142,rank:2,Highestscore:'87(41)'},
+ {name:"Shaurya Vardhan Singh Naruka",runs:4360,fifties:9,wickets:207,rank:1,Highestscore:'63(31)'},
+ {name:"Kishan Yadav",runs:2919,fifties:8,wickets:205,rank:3,Highestscore:'88*(67)'},
+ {name:"Balveer Singh Rathore",runs:2265,fifties:1,wickets:76,rank:8,Highestscore:'76(45)'},
+ {name:"Ashutosh Yadav",runs:2315,fifties:3,wickets:168,rank:4,Highestscore:'52*(66)'},
+ {name:"Kuldeep Singh Naruka",runs:1811,fifties:2,wickets:89,rank:11,Highestscore:'85*(34)'},
+ {name:"Mahendra Singh Rathore",runs:1426,fifties:0,wickets:80,rank:10,Highestscore:'46(36)'},
+ {name:"Piyush Yadav",runs:1051,fifties:1,wickets:123,rank:5,Highestscore:'50*(55)'},
+ {name:"Vishnu Yadav",runs:1211,fifties:1,wickets:125,rank:9,Highestscore:'64(39)'},
+ {name:"Yuvraj Singh Rathore",runs:994,fifties:2,wickets:49,rank:7,Highestscore:'77(42)'},
+ {name:"Yogendra Singh Bhati",runs:328,fifties:1,wickets:30,rank:6,Highestscore:'87(61)'},
+ {name:"Keshav Singh",runs:125,fifties:0,wickets:2,rank:12,Highestscore:'27(31)'},
+   {name:"Yogesh",runs:123,fifties:0,wickets:6,rank:13,Highestscore:'13(36)'}
 ];
 
 const p1=document.getElementById("ncPlayer1");
@@ -4416,7 +4417,8 @@ function compare(){
   {title:"TOTAL 50s",key:"fifties"},
   {title:"TOTAL RUNS",key:"runs"},
   {title:"TOTAL WICKETS",key:"wickets"},
-  {title:"CURRENT OVERALL RANKING",key:"rank",ranking:true}
+  {title:"CURRENT OVERALL RANKING",key:"rank",ranking:true},
+  {title:"HIGHEST SCORE",key:"Highest score"}
  ];
 
  output.innerHTML=categories.map(item=>{
