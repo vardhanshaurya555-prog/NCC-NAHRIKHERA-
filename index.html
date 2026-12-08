@@ -2188,10 +2188,10 @@ section,.section{max-width:100%;overflow-x:clip}
 
 <script>
 const teams = [
-  { name: "NPP", played: 3, won: 2, lost: 1, points: 4, nrr: 1.37 },
-  { name: "NSC", played: 3, won: 2, lost: 1, points: 4, nrr: 1.09 },
-  { name: "NKR", played: 3, won: 0, lost: 3, points: 0, nrr: -1.09 },
-  { name: "NRK", played: 3, won: 0, lost: 3, points: 0, nrr: -1.37 }
+  { name: "MON", played: 0, won: 0, lost: 0, points: 0, nrr: 0 },
+  { name: "GANG", played: 0, won: 0, lost: 0, points: 0, nrr: 0 },
+  { name: "KNIGHTS", played: 0, won: 0, lost: 0, points: 0, nrr: 0 },
+  { name: "DOM", played: 0, won: 0, lost: 0, points: 0, nrr: 0 }
 ];
 
 function renderPointsTable() {
@@ -2226,114 +2226,406 @@ renderPointsTable();
 
    
 
-  <!-- NCCI GOLDEN BRACKET SCORECARDS -->
-<section class="ncci-golden-scorecards" style="margin:24px 0;padding:18px;border:1px solid #b8860b;border-radius:16px;background:linear-gradient(145deg,#171205,#090806);color:#f5edcf;">
 
-  <div style="text-align:center;margin-bottom:18px;">
-    <div style="color:#ffd700;font-size:11px;font-weight:900;letter-spacing:2px;">NCCI CHAMPIONSHIP</div>
-    <h2 style="margin:6px 0;color:#ffd700;font-family:Georgia,serif;letter-spacing:2px;">GOLDEN BRACKET</h2>
-    <div style="font-size:11px;color:#c9b982;">SEMI FINALS & GRAND FINAL</div>
-  </div>
+<!-- NCC UPCOMING FIXTURES -->
 
-  <!-- SEMI FINAL 2 -->
-  <article style="margin:14px 0;padding:14px;border:1px solid #8f6b1a;border-radius:12px;background:#100d07;">
-    <div style="color:#ffd700;font-size:12px;font-weight:900;">SEMI FINAL 2 · NSC vs NPP</div>
-    <div style="font-size:10px;color:#c9b982;margin:7px 0 12px;">11 NOVEMBER 2026 · VENUE: NBG</div>
+<style>
+.ncc-upcoming .npl-score-card {
+  border: 1px solid #b88b35;
+  background: linear-gradient(145deg,#171717,#090909);
+}
+.ncc-upcoming .npl-score-top strong,
+.ncc-upcoming .npl-score-info strong,
+.ncc-upcoming .npl-score-btn {
+  color: #d8ad54 !important;
+}
+.ncc-upcoming .npl-score-btn {
+  border-color: #b88b35;
+}
+.ncc-final .npl-score-card {
+  border: 1px solid #c5a15a;
+  background: linear-gradient(145deg,#33251b,#111111 65%,#211b16);
+}
+.ncc-final .npl-score-top strong,
+.ncc-final .npl-score-info strong,
+.ncc-final .npl-score-btn {
+  color: #e4c47b !important;
+}
+.ncc-final .npl-score-btn {
+  border-color: #c5a15a;
+}
+.ncc-upcoming .npl-team,
+.ncc-final .npl-team {
+  color: #e4c47b;
+}
+.ncc-upcoming .npl-runs,
+.ncc-final .npl-runs {
+  color: #ffffff;
+}
+</style>
 
-    <div style="display:flex;align-items:center;justify-content:space-around;text-align:center;">
-      <div><b style="color:#ffd700;">NSC</b><div style="font-size:22px;font-weight:900;">38/3</div><small>8.3 overs</small></div>
-      <b style="color:#b8860b;">VS</b>
-      <div><b style="color:#ffd700;">NPP</b><div style="font-size:22px;font-weight:900;">41/0</div><small>11.4 overs</small></div>
-    </div>
+<!-- SEMI FINAL 1 -->
 
-    <div style="margin:12px 0;padding:9px;text-align:center;border:1px solid #7b6429;border-radius:8px;color:#ffe28a;font-weight:900;">NPP WON BY 10 WICKETS</div>
+<div class="npl-featured ncc-upcoming">
+<div class="npl-score-card">
+<div class="npl-score-top">
+<small>NCC SEMI-FINAL 1</small>
+<strong>UPCOMING</strong>
+</div>
 
-    <button class="npl-score-btn" onclick="toggleNPLScorecard(this)" aria-expanded="false" style="width:100%;border:1px solid #b8860b;color:#ffd700;background:#171106;">GOLDEN SCORECARD +</button>
+<div style="font-size:11px;color:#c5a15a;margin-bottom:10px">
+11 DECEMBER 2026 · VENUE: NCG
+</div>
 
-    <div class="npl-score-details">
-      <div class="npl-score-inner" style="padding:12px;color:#f5edcf;">
+<div class="npl-score-row">
+<div class="npl-side">
+<div class="npl-team">KNIGHT WARRIORS</div>
+<div class="npl-runs">-</div>
+<small>- Overs</small>
+</div>
+<div class="npl-vs">VS</div>
+<div class="npl-side">
+<div class="npl-team">DOMINATORS</div>
+<div class="npl-runs">-</div>
+<small>- Overs</small>
+</div>
+</div>
 
-        <b style="color:#ffd700;">NSC · 1ST INNINGS · 38/3</b>
-        <div style="overflow-x:auto;">
-          <table style="width:100%;min-width:350px;color:#f5edcf;">
-            <tr><th>BATTER</th><th>R</th><th>B</th><th>4s</th><th>6s</th><th>SR</th></tr>
-            <tr><td>Shaurya</td><td>22</td><td>19</td><td>3</td><td>1</td><td>115.79</td></tr>
-            <tr><td>Piyush</td><td>0</td><td>7</td><td>0</td><td>0</td><td>0.00</td></tr>
-            <tr><td>Ashutosh</td><td>16</td><td>25</td><td>3</td><td>0</td><td>64.00</td></tr>
-          </table>
-        </div>
+<div style="margin-top:12px;font-size:12px;font-weight:800;color:#d8ad54">
+MATCH RESULT: -
+</div>
 
-        <div style="margin-top:7px;font-size:11px;">Bowling — NPP: Yash 3.0-0-9-0; Kishan 5.3-0-29-3</div>
+<button class="npl-score-btn" onclick="toggleNPLScorecard(this)" aria-expanded="false">
+SCORECARD +
+</button>
 
-        <b style="display:block;color:#ffd700;margin-top:16px;">NPP · 2ND INNINGS · 41/0</b>
-        <div style="overflow-x:auto;">
-          <table style="width:100%;min-width:350px;color:#f5edcf;">
-            <tr><th>BATTER</th><th>R</th><th>B</th><th>4s</th><th>6s</th><th>SR</th></tr>
-            <tr><td>Yash*</td><td>32</td><td>42</td><td>5</td><td>1</td><td>76.19</td></tr>
-            <tr><td>Kishan</td><td>6</td><td>14</td><td>1</td><td>0</td><td>42.86</td></tr>
-            <tr><td>Keshav</td><td>3</td><td>8</td><td>0</td><td>0</td><td>37.50</td></tr>
-          </table>
-        </div>
+<div class="npl-score-details">
+<div class="npl-score-inner">
+<div class="npl-score-info">
 
-        <div style="margin-top:7px;font-size:11px;">Bowling — NSC: Piyush 7.0-0-25-0; Ashutosh 4.4-0-16-0</div>
-        <small style="color:#c9b982;">Player of the Match: Yash</small>
+<strong>MATCH INFORMATION</strong>
+<div>Date: 11 December 2026</div>
+<div>Time: -</div>
+<div>Venue: NCG</div>
+<div>Toss: -</div>
+<div>Decision: -</div>
+<div>Result: -</div>
 
-      </div>
-    </div>
-  </article>
+<hr style="border-color:#b88b35;margin:12px 0">
 
-  <!-- SEMI FINAL 3 -->
-  <article style="margin:14px 0;padding:14px;border:1px solid #8f6b1a;border-radius:12px;background:#100d07;">
-    <div style="color:#ffd700;font-size:12px;font-weight:900;">SEMI FINAL 3 · NPP vs NKR</div>
-    <div style="font-size:10px;color:#c9b982;margin:7px 0 12px;">NPL 2026</div>
+<strong>1. KNIGHT WARRIORS — -/-</strong>
+<div>Overs: -</div>
+<div>Batting: -</div>
 
-    <div style="display:flex;align-items:center;justify-content:space-around;text-align:center;">
-      <div><b style="color:#ffd700;">NPP</b><div style="font-size:22px;font-weight:900;">90/3</div><small>20 overs</small></div>
-      <b style="color:#b8860b;">VS</b>
-      <div><b style="color:#ffd700;">NKR</b><div style="font-size:22px;font-weight:900;">38/4</div><small>8.5 overs</small></div>
-    </div>
+<div style="overflow-x:auto">
+<table>
+<thead><tr><th>Batter</th><th>Dismissal</th><th>R</th><th>B</th><th>4s</th><th>6s</th><th>SR</th></tr></thead>
+<tbody>
+<tr><td>Shaurya (C)</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Piyush</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Ashutosh</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Lokesh</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><th>Extras</th><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><th>TOTAL</th><th>-</th><th>-/-</th><th>-</th><th>-</th><th>-</th><th>-</th></tr>
+</tbody>
+</table>
+</div>
 
-    <div style="margin:12px 0;padding:9px;text-align:center;border:1px solid #7b6429;border-radius:8px;color:#ffe28a;font-weight:900;">NPP WON BY 52 RUNS</div>
+<p><strong>Fall of wickets</strong></p>
+<p>-</p>
+<p><strong>Batting summary</strong></p>
+<p>-</p>
 
-    <div style="font-size:11px;color:#c9b982;margin-bottom:8px;">Toss: NPP won and elected to bat.</div>
-    <div style="font-size:11px;line-height:1.7;margin-bottom:12px;">
-      <b style="color:#ffd700;">NPP:</b> Yash, Kishan (C), Ashutosh, Yogesh<br>
-      <b style="color:#ffd700;">NKR:</b> Shaurya (C), Kuldeep, Piyush, Keshav
-    </div>
+<p><strong>Bowling — DOMINATORS</strong></p>
+<div style="overflow-x:auto">
+<table>
+<thead><tr><th>Bowler</th><th>O</th><th>M</th><th>R</th><th>W</th><th>Econ</th></tr></thead>
+<tbody>
+<tr><td>Yuvraj (C)</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Kishan</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Yash</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Yogesh</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+</tbody>
+</table>
+</div>
 
-    <button class="npl-score-btn" onclick="toggleNPLScorecard(this)" aria-expanded="false" style="width:100%;border:1px solid #b8860b;color:#ffd700;background:#171106;">GOLDEN SCORECARD +</button>
+<hr style="border-color:#b88b35;margin:12px 0">
 
-    <div class="npl-score-details">
-      <div class="npl-score-inner" style="padding:12px;color:#f5edcf;">
+<strong>2. DOMINATORS — -/-</strong>
+<div>Overs: -</div>
+<div>Batting: -</div>
 
-        <b style="color:#ffd700;">NPP · 1ST INNINGS · 90/3 (20 OVERS)</b>
-        <div style="overflow-x:auto;">
-          <table style="width:100%;min-width:350px;color:#f5edcf;">
-            <tr><th>BATTER</th><th>R</th><th>B</th><th>4s</th><th>6s</th><th>SR</th></tr>
-            <tr><td>Yash</td><td>33</td><td>36</td><td>4</td><td>2</td><td>91.67</td></tr>
-            <tr><td>Kishan (C)</td><td>32</td><td>54</td><td>4</td><td>2</td><td>59.26</td></tr>
-            <tr><td>Ashutosh</td><td>17</td><td>24</td><td>3</td><td>0</td><td>70.83</td></tr>
-            <tr><td>Yogesh*</td><td>4</td><td>6</td><td>0</td><td>0</td><td>66.67</td></tr>
-          </table>
-        </div>
-        <div style="font-size:11px;margin-top:7px;">Extras: 4 · Total: 90/3 · RR: 4.50</div>
+<div style="overflow-x:auto">
+<table>
+<thead><tr><th>Batter</th><th>Dismissal</th><th>R</th><th>B</th><th>4s</th><th>6s</th><th>SR</th></tr></thead>
+<tbody>
+<tr><td>Yuvraj (C)</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Kishan</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Yash</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Yogesh</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><th>Extras</th><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><th>TOTAL</th><th>-</th><th>-/-</th><th>-</th><th>-</th><th>-</th><th>-</th></tr>
+</tbody>
+</table>
+</div>
 
-        <b style="display:block;color:#ffd700;margin-top:16px;">NKR · 2ND INNINGS · 38/4 (8.5 OVERS)</b>
-        <div style="overflow-x:auto;">
-          <table style="width:100%;min-width:350px;color:#f5edcf;">
-            <tr><th>BATTER</th><th>R</th><th>B</th><th>4s</th><th>6s</th><th>SR</th></tr>
-            <tr><td>Kuldeep</td><td>9</td><td>18</td><td>2</td><td>0</td><td>50.00</td></tr>
-            <tr><td>Piyush</td><td>7</td><td>12</td><td>1</td><td>0</td><td>58.33</td></tr>
-            <tr><td>Shaurya (C)</td><td>10</td><td>9</td><td>2</td><td>0</td><td>111.11</td></tr>
-            <tr><td>Keshav</td><td>6</td><td>12</td><td>0</td><td>0</td><td>50.00</td></tr>
-          </table>
-        </div>
-        <div style="font-size:11px;margin-top:7px;">Extras: 6 · Total: 38/4 · RR: 4.47</div>
-        <small style="color:#c9b982;">Bowling figures and fall of wickets not provided.</small>
+<p><strong>Fall of wickets</strong></p><p>-</p>
+<p><strong>Batting summary</strong></p><p>-</p>
 
-      </div>
-    </div>
-  </article>
+<p><strong>Bowling — KNIGHT WARRIORS</strong></p>
+<div style="overflow-x:auto">
+<table>
+<thead><tr><th>Bowler</th><th>O</th><th>M</th><th>R</th><th>W</th><th>Econ</th></tr></thead>
+<tbody>
+<tr><td>Shaurya</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Piyush</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Ashutosh</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Lokesh</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+</tbody>
+</table>
+</div>
+
+<hr style="border-color:#b88b35;margin:12px 0">
+<strong>MAN OF THE MATCH</strong>
+<p>-</p>
+<strong>TOP PERFORMERS</strong>
+<p>-</p>
+</div></div></div></div>
+
+<!-- SEMI FINAL 2 -->
+
+<div class="npl-featured ncc-upcoming">
+<div class="npl-score-card">
+<div class="npl-score-top">
+<small>NCC SEMI-FINAL 2</small>
+<strong>UPCOMING</strong>
+</div>
+<div style="font-size:11px;color:#c5a15a;margin-bottom:10px">
+12 DECEMBER 2026 · VENUE: NCG
+</div>
+
+<div class="npl-score-row">
+<div class="npl-side">
+<div class="npl-team">MONSTERS</div>
+<div style="font-size:12px;color:#9cabc4">HOME</div>
+<div class="npl-runs">-</div>
+<small>- Overs</small>
+</div>
+<div class="npl-vs">VS</div>
+<div class="npl-side">
+<div class="npl-team">GANGSTERS</div>
+<div style="font-size:12px;color:#9cabc4">AWAY</div>
+<div class="npl-runs">-</div>
+<small>- Overs</small>
+</div>
+</div>
+
+<div style="margin-top:12px;font-size:12px;font-weight:800;color:#d8ad54">
+MATCH RESULT: -
+</div>
+<button class="npl-score-btn" onclick="toggleNPLScorecard(this)" aria-expanded="false">SCORECARD +</button>
+
+<div class="npl-score-details">
+<div class="npl-score-inner">
+<div class="npl-score-info">
+<strong>MATCH INFORMATION</strong>
+<div>Date: 12 December 2026</div>
+<div>Time: -</div>
+<div>Venue: NCG</div>
+<div>Toss: -</div>
+<div>Decision: -</div>
+<div>Result: -</div>
+
+<hr style="border-color:#b88b35;margin:12px 0">
+
+<strong>1. MONSTERS — -/-</strong>
+<div>Overs: -</div>
+<div>Batting: -</div>
+<div style="overflow-x:auto">
+<table>
+<thead><tr><th>Batter</th><th>Dismissal</th><th>R</th><th>B</th><th>4s</th><th>6s</th><th>SR</th></tr></thead>
+<tbody>
+<tr><td>Shaurya (C)</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Yash</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Yuvraj</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Yogesh</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><th>Extras</th><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><th>TOTAL</th><th>-</th><th>-/-</th><th>-</th><th>-</th><th>-</th><th>-</th></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Fall of wickets</strong></p><p>-</p>
+<p><strong>Batting summary</strong></p><p>-</p>
+
+<p><strong>Bowling — GANGSTERS</strong></p>
+<div style="overflow-x:auto">
+<table>
+<thead><tr><th>Bowler</th><th>O</th><th>M</th><th>R</th><th>W</th><th>Econ</th></tr></thead>
+<tbody>
+<tr><td>Kishan (C)</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Ashutosh</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Piyush</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Lokesh</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+</tbody>
+</table>
+</div>
+
+<hr style="border-color:#b88b35;margin:12px 0">
+
+<strong>2. GANGSTERS — -/-</strong>
+<div>Overs: -</div>
+<div>Batting: -</div>
+<div style="overflow-x:auto">
+<table>
+<thead><tr><th>Batter</th><th>Dismissal</th><th>R</th><th>B</th><th>4s</th><th>6s</th><th>SR</th></tr></thead>
+<tbody>
+<tr><td>Kishan (C)</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Ashutosh</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Piyush</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Lokesh</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><th>Extras</th><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><th>TOTAL</th><th>-</th><th>-/-</th><th>-</th><th>-</th><th>-</th><th>-</th></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Fall of wickets</strong></p><p>-</p>
+<p><strong>Batting summary</strong></p><p>-</p>
+
+<p><strong>Bowling — MONSTERS</strong></p>
+<div style="overflow-x:auto">
+<table>
+<thead><tr><th>Bowler</th><th>O</th><th>M</th><th>R</th><th>W</th><th>Econ</th></tr></thead>
+<tbody>
+<tr><td>Shaurya</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Yash</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Yuvraj</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Yogesh</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+</tbody>
+</table>
+</div>
+<hr style="border-color:#b88b35;margin:12px 0">
+<strong>MAN OF THE MATCH</strong><p>-</p>
+<strong>TOP PERFORMERS</strong><p>-</p>
+</div></div></div></div>
+
+<!-- GRAND FINAL -->
+
+<div class="npl-featured ncc-final">
+<div class="npl-score-card">
+<div class="npl-score-top">
+<small>NCC GRAND FINAL</small>
+<strong>UPCOMING</strong>
+</div>
+<div style="font-size:11px;color:#e4c47b;margin-bottom:10px">
+13 DECEMBER 2026 · VENUE: NCG
+</div>
+
+<div class="npl-score-row">
+<div class="npl-side">
+<div class="npl-team">WINNER SF1</div>
+<div class="npl-runs">-</div>
+<small>- Overs</small>
+</div>
+<div class="npl-vs">VS</div>
+<div class="npl-side">
+<div class="npl-team">WINNER SF2</div>
+<div class="npl-runs">-</div>
+<small>- Overs</small>
+</div>
+</div>
+
+<div style="margin-top:12px;font-size:12px;font-weight:800;color:#e4c47b">
+CHAMPION: -
+</div>
+<button class="npl-score-btn" onclick="toggleNPLScorecard(this)" aria-expanded="false">SCORECARD +</button>
+
+<div class="npl-score-details">
+<div class="npl-score-inner">
+<div class="npl-score-info">
+
+<strong>MATCH INFORMATION</strong>
+<div>Date: 13 December 2026</div>
+<div>Time: -</div>
+<div>Venue: NCG</div>
+<div>Toss: -</div>
+<div>Decision: -</div>
+<div>Result: -</div>
+<div>Champion: -</div>
+
+<hr style="border-color:#c5a15a;margin:12px 0">
+
+<strong>1. WINNER SEMI-FINAL 1 — -/-</strong>
+<div>Team: -</div>
+<div>Overs: -</div>
+<div>Batting: -</div>
+<div style="overflow-x:auto">
+<table>
+<thead><tr><th>Batter</th><th>Dismissal</th><th>R</th><th>B</th><th>4s</th><th>6s</th><th>SR</th></tr></thead>
+<tbody>
+<tr><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><th>Extras</th><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><th>TOTAL</th><th>-</th><th>-/-</th><th>-</th><th>-</th><th>-</th><th>-</th></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Fall of wickets</strong></p><p>-</p>
+<p><strong>Batting summary</strong></p><p>-</p>
+<p><strong>Bowling — WINNER SF2</strong></p>
+<div style="overflow-x:auto">
+<table>
+<thead><tr><th>Bowler</th><th>O</th><th>M</th><th>R</th><th>W</th><th>Econ</th></tr></thead>
+<tbody>
+<tr><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+</tbody>
+</table>
+</div>
+
+<hr style="border-color:#c5a15a;margin:12px 0">
+
+<strong>2. WINNER SEMI-FINAL 2 — -/-</strong>
+<div>Team: -</div>
+<div>Overs: -</div>
+<div>Batting: -</div>
+<div style="overflow-x:auto">
+<table>
+<thead><tr><th>Batter</th><th>Dismissal</th><th>R</th><th>B</th><th>4s</th><th>6s</th><th>SR</th></tr></thead>
+<tbody>
+<tr><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><th>Extras</th><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><th>TOTAL</th><th>-</th><th>-/-</th><th>-</th><th>-</th><th>-</th><th>-</th></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Fall of wickets</strong></p><p>-</p>
+<p><strong>Batting summary</strong></p><p>-</p>
+<p><strong>Bowling — WINNER SF1</strong></p>
+<div style="overflow-x:auto">
+<table>
+<thead><tr><th>Bowler</th><th>O</th><th>M</th><th>R</th><th>W</th><th>Econ</th></tr></thead>
+<tbody>
+<tr><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+</tbody>
+</table>
+</div>
+
+<hr style="border-color:#c5a15a;margin:12px 0">
+<strong>MAN OF THE MATCH</strong><p>-</p>
+<strong>TOP PERFORMERS</strong><p>-</p>
+<strong>CHAMPIONS</strong><p>-</p>
+</div></div></div></div>
+  
 
    <!-- ═══════════════════════════════════════════
      NCCI GRAND FINALE 2026 - INDEPENDENT SECTION
